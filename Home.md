@@ -1,6 +1,8 @@
 Welcome to the Freelance-iOS-ApplicationSignature wiki
 
-All Freelancers face of a problem that ## "Are you developed this App?"
+All Freelancers face of a problem that 
+
+## "**Are you developed this App?**"
 
 Save your time to prove this make your app tell him 
 
